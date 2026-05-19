@@ -1,7 +1,7 @@
 package cw3;
 
 public class Main {
-    public static void Main(String[] args) {
+    public static void main(String[] args) {
 
         ProduktMenu p1 = new ProduktMenu("P01", "Kawa czarna", 10, "kawa");
         ProduktMenu p2 = new ProduktMenu("P02", "Kawa mleczna", 12, "kawa");
